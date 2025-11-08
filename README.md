@@ -1,0 +1,2 @@
+# chiribot
+ok bot
